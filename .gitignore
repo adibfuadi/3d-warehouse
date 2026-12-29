@@ -1,2 +1,6 @@
 node_modules
 dist
+
+# Claude (catatan & konfigurasi lokal)
+/claude/
+.claude/
